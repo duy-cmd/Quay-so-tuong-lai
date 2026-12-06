@@ -1,0 +1,12 @@
+UPLOAD 6 FILE NAY VAO THU MUC GOC REPOSITORY (CUNG CAP README.md):
+index.html
+manifest.webmanifest
+sw.js
+icon-192.png
+icon-512.png
+icon-512-maskable.png
+
+Neu GitHub hoi ghi de file cu, chon Commit changes.
+Sau do vao Settings > Pages > Deploy from a branch > main > /(root) > Save.
+Cho GitHub Pages xuat ban, mo URL Pages bang Chrome Android > dau 3 cham > Cai dat ung dung.
+PWA can HTTPS. Mo app online lan dau de luu cache va ho tro offline.

@@ -1,1 +1,1 @@
-Upload TOÀN BỘ file trong ZIP vào thư mục gốc repository GitHub (cùng cấp index.html), sau đó Commit changes. Chờ GitHub Pages deploy xong rồi mở lại trang bằng Chrome.
+Đây là bản khôi phục giao diện cũ: nền xanh đậm, 6 bóng số xanh, hiệu ứng quay và hiện lần lượt, tốc độ Nhanh/Bình thường, Đặt lại, lịch sử 10 lượt. Upload toàn bộ file trong ZIP vào thư mục gốc GitHub và ghi đè index.html cũ.

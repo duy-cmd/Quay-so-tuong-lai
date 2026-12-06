@@ -1,33 +1,26 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icon-192.png">
-<title>Quay số may mắn</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png">
+<title>Quay số may mắn 1–55</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#101827,#243b55);color:#fff;font-family:system-ui,Arial;min-height:100vh;display:grid;place-items:center;padding:20px}
-main{width:min(560px,100%);text-align:center;background:#ffffff12;border:1px solid #ffffff25;border-radius:24px;padding:26px 18px;box-shadow:0 18px 50px #0005}
-h1{margin:0 0 8px;font-size:28px}.sub{opacity:.8;margin:0 0 24px}
-.balls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px auto;max-width:390px}
-.ball{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#cbd5e1);color:#172033;font-size:clamp(28px,8vw,42px);font-weight:800;box-shadow:inset -5px -7px 12px #64748b55,0 7px 16px #0004}
-.ball.spin{animation:roll .55s ease-in-out infinite alternate}@keyframes roll{from{transform:rotate(-12deg) scale(.94)}to{transform:rotate(12deg) scale(1.04)}}
-button{border:0;border-radius:14px;padding:14px 22px;font-size:17px;font-weight:700;cursor:pointer;margin:5px}
-#draw{background:#fbbf24;color:#222}#again{background:#e2e8f0;color:#172033}
-small{opacity:.75}.history{text-align:left;margin:25px auto 0;max-width:390px}.history h3{margin-bottom:8px}.history ol{padding-left:24px;line-height:1.8}
-</style></head>
-<body><main>
-<h1>🎲 QUAY SỐ MAY MẮN</h1><p class="sub">Chọn ngẫu nhiên 6 số khác nhau từ 1 đến 55</p>
-<div class="balls" id="balls"><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div></div>
-<button id="draw">QUAY SỐ</button><button id="again">QUAY LẠI</button>
-<div class="history"><h3>Lịch sử gần đây</h3><ol id="history"><li>Chưa có lượt quay</li></ol></div>
-<p><small>Ứng dụng hoạt động cả khi không có mạng sau lần mở đầu tiên.</small></p>
-</main>
+:root{color-scheme:dark;--bg:#101827;--panel:#182438;--muted:#9aa9bf;--blue:#3478f6;--gold:#ffd166}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px 14px;background:radial-gradient(ellipse at top,#203b65 0,#101827 55%);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#f5f7fb;display:flex;justify-content:center;align-items:center}
+main{width:min(100%,520px);background:rgba(24,36,56,.94);border:1px solid #30435f;border-radius:24px;padding:25px 20px;box-shadow:0 24px 70px #0008}header{text-align:center;margin-bottom:24px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:800}h1{font-size:clamp(25px,7vw,36px);margin:8px 0 5px}.sub{color:var(--muted);font-size:14px}
+.balls{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:25px 0 17px}.ball{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(30px,9vw,43px);font-weight:850;font-variant-numeric:tabular-nums;background:linear-gradient(145deg,#26364e,#111c2d);border:2px solid #40516a;color:#8291a7;box-shadow:inset 0 5px 12px #0005,0 7px 16px #0003;transition:transform .2s}.ball.filled{background:radial-gradient(circle at 32% 25%,#78b2ff,#2865d5 65%,#17449d);border-color:#8dbaff;color:white;box-shadow:0 8px 24px #2468d877,inset 0 2px 8px #ffffff55;animation:pop .38s cubic-bezier(.2,1.5,.5,1)}.ball.spinning{color:#fff;background:linear-gradient(135deg,#2859a8,#18325d);border-color:#6ca2ff;animation:pulse .13s infinite alternate}
+@keyframes pop{from{transform:scale(.65) rotate(-12deg)}to{transform:scale(1) rotate(0)}}@keyframes pulse{from{transform:scale(.96)}to{transform:scale(1.04)}}.status{text-align:center;min-height:24px;color:var(--muted);font-size:14px;margin-bottom:18px}
+button{border:0;border-radius:14px;padding:16px 18px;font-size:16px;font-weight:800;cursor:pointer}#draw{width:100%;background:linear-gradient(100deg,#3478f6,#5a9cff);color:white;box-shadow:0 8px 22px #3478f655}#draw:disabled{opacity:.65;cursor:wait}.controls{display:flex;gap:10px;margin-top:11px}.controls button{flex:1;background:#26364d;color:#dbe7f8;font-size:14px;padding:12px}button:active{transform:scale(.98)}.history{margin-top:25px;border-top:1px solid #34445b;padding-top:18px}.history-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:750}#clear{background:transparent;color:#9fb0c7;padding:5px 8px;font-size:12px}.entry{display:flex;align-items:center;gap:10px;margin:9px 0}.entry small{color:var(--muted);width:25px}.mini{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;flex:1}.mini span{background:#263b59;border-radius:20px;text-align:center;padding:7px 0;font-weight:750;font-size:13px}.note{text-align:center;color:#8292a9;font-size:11px;margin:20px 0 0;line-height:1.5}@media(min-width:440px){main{padding:30px}}
+</style></head><body><main><header><div class="eyebrow">RANDOM NUMBER GENERATOR</div><h1>QUAY SỐ MAY MẮN</h1><div class="sub">Chọn 6 số ngẫu nhiên từ 01 đến 55</div></header>
+<section class="balls" id="balls" aria-live="polite"><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div><div class="ball">?</div></section>
+<div class="status" id="status">Sẵn sàng quay số</div><button id="draw">🎲 QUAY SỐ</button><div class="controls"><button id="speed">Tốc độ: Bình thường</button><button id="reset">Đặt lại</button></div>
+<section class="history" id="history" hidden><div class="history-head"><span>Lịch sử quay</span><button id="clear">XÓA LỊCH SỬ</button></div><div id="entries"></div></section><p class="note">Mỗi lượt quay gồm 6 số khác nhau. Kết quả được tạo ngẫu nhiên ngay trên thiết bị.</p></main>
 <script>
-const balls=[...document.querySelectorAll('.ball')],hist=document.getElementById('history');let last=[];
-function draw(){balls.forEach(b=>b.classList.add('spin'));let nums=Array.from({length:55},(_,i)=>i+1);for(let i=nums.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[nums[i],nums[j]]=[nums[j],nums[i]]}last=nums.slice(0,6).sort((a,b)=>a-b);
-setTimeout(()=>{balls.forEach((b,i)=>{b.textContent=last[i];b.classList.remove('spin')});let li=document.createElement('li');li.textContent=last.join(' - ');if(hist.firstElementChild?.textContent==='Chưa có lượt quay')hist.innerHTML='';hist.prepend(li);while(hist.children.length>10)hist.lastElementChild.remove()},1100)}
-document.getElementById('draw').onclick=draw;document.getElementById('again').onclick=()=>last.length?draw():draw();
+const balls=[...document.querySelectorAll('.ball')], draw=document.querySelector('#draw');const statusEl=document.querySelector('#status'), historyEl=document.querySelector('#history'), entries=document.querySelector('#entries');let busy=false, fast=false, round=0, history=[];
+function randomSix(){const a=Array.from({length:55},(_,i)=>i+1);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a.slice(0,6).sort((x,y)=>x-y);}
+function showHistory(){historyEl.hidden=history.length===0;entries.innerHTML='';history.forEach((nums,index)=>{const row=document.createElement('div');row.className='entry';const label=document.createElement('small');label.textContent='#'+(history.length-index);const group=document.createElement('div');group.className='mini';nums.forEach(n=>{const s=document.createElement('span');s.textContent=String(n).padStart(2,'0');group.appendChild(s);});row.append(label,group);entries.appendChild(row);});}
+function spin(){if(busy)return;busy=true;draw.disabled=true;draw.textContent='ĐANG QUAY...';const result=randomSix();let revealed=0;balls.forEach(b=>{b.textContent='?';b.className='ball';});statusEl.textContent='Đang chọn các con số...';const interval=fast?100:65, pause=fast?420:850;const ticker=setInterval(()=>{balls.forEach((b,i)=>{if(i>=revealed){b.textContent=String(1+Math.floor(Math.random()*55)).padStart(2,'0');b.className='ball spinning';}});},interval);
+function revealNext(){clearInterval(ticker);if(revealed<6){balls[revealed].textContent=String(result[revealed]).padStart(2,'0');balls[revealed].className='ball filled';revealed++;statusEl.textContent=`Đã có ${revealed}/6 số`;if(revealed<6){const t=setInterval(()=>{for(let i=revealed;i<6;i++)balls[i].textContent=String(1+Math.floor(Math.random()*55)).padStart(2,'0');},interval);setTimeout(()=>{clearInterval(t);revealNext();},pause);}else{round++;history.unshift(result);history=history.slice(0,10);showHistory();statusEl.textContent=`Hoàn thành lượt quay #${round}`;busy=false;draw.disabled=false;draw.textContent='🔄 QUAY LẠI';}}}setTimeout(revealNext,pause);}
+draw.addEventListener('click',spin);document.querySelector('#speed').addEventListener('click',e=>{fast=!fast;e.currentTarget.textContent='Tốc độ: '+(fast?'Nhanh':'Bình thường');});document.querySelector('#reset').addEventListener('click',()=>{if(busy)return;balls.forEach(b=>{b.textContent='?';b.className='ball';});statusEl.textContent='Sẵn sàng quay số';draw.textContent='🎲 QUAY SỐ';});document.querySelector('#clear').addEventListener('click',()=>{history=[];round=0;showHistory();});
 if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));
 </script></body></html>
